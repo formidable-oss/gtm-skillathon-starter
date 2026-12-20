@@ -44,7 +44,7 @@ Short answers. `RULES.md` wins on any conflict.
 
 **Private repository?** Not allowed. The repository must be public at submission time and through the demos.
 
-**What happens to my skill after the event?** It is forked into the Formidable Builders GitHub organization (<https://github.com/formidable-oss>) and stays public there under MIT. Submitting is consent to this. Do not include anything you are not willing to publish.
+**What happens to my skill after the event?** It is forked into the Formidable Builders GitHub organization (<https://github.com/formidable-oss>) and stays public there under the MIT + NO CLAUDE License (`MITNC-1.0`). Submitting is consent to this. Do not include anything you are not willing to publish.
 
 **How big can the repository be?** Keep data under 25 MB. Large files slow the clone in front of the jury.
 
